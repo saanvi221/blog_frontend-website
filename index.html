@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MyBlog</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand fw-bold">MyBlog</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse justify-content-end" id="navMenu">
+<ul class="navbar-nav align-items-center">
+
+<li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+<li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+<li class="nav-item"><a href="#blogs" class="nav-link">Blogs</a></li>
+
+<li class="nav-item ms-3">
+<a href="admin.html" class="btn btn-outline-light btn-sm">Admin</a>
+</li>
+
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div class="container hero-content">
+<div class="hero-glass text-center">
+
+<h1 class="hero-title">Welcome to MyBlog 🚀</h1>
+
+<p class="hero-subtitle">
+Discover amazing blogs, learn new skills, and grow every day.
+</p>
+
+<div class="hero-buttons mt-4">
+<a href="#blogs" class="btn btn-primary">Explore Blogs</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+<div class="container">
+<div class="about-box">
+<div class="row align-items-center">
+
+<div class="col-md-6">
+<h2>About MyBlog</h2>
+<p>Modern blogging platform to explore knowledge.<br><br>
+MyBlog is a modern blogging platform where you can explore useful articles across multiple categories.<br><br>
+
+We aim to make learning simple, fast, and accessible for everyone.
+</p>
+</div>
+
+<div class="col-md-6 text-center">
+<img src="uploads/image3.jpg" class="about-img">
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- CATEGORY + SEARCH -->
+<section class="explore-section">
+<div class="container">
+
+<h2 class="text-center mb-4">Explore Blogs</h2>
+
+<div class="search-box mb-4">
+<input type="text" id="searchBlog" placeholder="Search blogs...">
+</div>
+
+<div id="categoryContainer" class="category-scroll"></div>
+
+</div>
+</section>
+
+<!-- BLOGS -->
+<section id="blogs">
+<div class="container">
+
+<h2 class="text-center mb-5">Latest Blogs</h2>
+
+<div id="blogContainer" class="row g-4"></div>
+
+</div>
+</section>
+
+
+
+<footer class="text-center mt-5">
+<p>© 2026 MyBlog</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
